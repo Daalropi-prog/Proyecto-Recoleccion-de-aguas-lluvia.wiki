@@ -1,5 +1,4 @@
-[PDF del esquema del circuito.pdf](https://github.com/user-attachments/files/19101639/PDF.del.esquema.del.circuito.pdf)
-[PDF del esquema del circuito (Color).pdf](https://github.com/user-attachments/files/19101660/PDF.del.esquema.del.circuito.Color.pdf)
+[PDF del esquema del circuito.pdf](https://github.com/user-attachments/files/19101660/PDF.del.esquema.del.circuito.Color.pdf)
 
 
 
